@@ -1,0 +1,28 @@
+---
+title: Mint Free 3D Models (CC0 GLB Library)
+homepage: https://mint.gg/free-3d-models
+category: ImageProcessing
+description: "Open public-domain catalog of 8,573 unique CC0 1.0 3D GLB models across 38 categories with a public JSON catalog API (https://mint.gg/free-3d-models/catalog.json) and GitHub snapshot. Covers architecture, vehicles, furniture, nature, props, characters, electronics, and game assets with PBR materials ready for 3D vision, reconstruction, rendering, and simulation research. No signup or attribution required."
+version: "2026-12"
+keywords: 3D models, GLB, glTF, CC0, 3D dataset, computer graphics, 3D vision, mesh, PBR
+image:
+temporal: false
+spatial: true
+access_level: public
+copyrights: CC0-1.0
+accrual_periodicity: weekly
+specification: https://mint.gg/free-3d-models/catalog.json
+data_quality: true
+data_dictionary: https://mint.gg/free-3d-models/catalog.json
+language: en
+license: CC0-1.0
+publisher:
+  - Mint
+organization:
+  - Mint (mint.gg)
+issued_time: 2026.12
+sources:
+  - Mint Modeler CC0 originals
+  - Kenney CC0 Car Kit
+references:
+  - https://github.com/mintdotgg/free-3d-models
